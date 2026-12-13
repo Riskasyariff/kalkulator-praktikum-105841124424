@@ -15,3 +15,7 @@ python3 kalkulator.py
 ## Fitur
 
 - Penjumlahan dan pengurangan
+
+## Penulis
+
+Riska Amalia Putri. Pengembangan praktikum ini dibantu GitHub Copilot.
