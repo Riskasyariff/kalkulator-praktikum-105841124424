@@ -1,6 +1,6 @@
 # Kalkulator Sederhana
 
-Proyek latihan praktikum Git.
+Proyek latihan praktikum Git (simulasi kolaborasi Informatika).
 
 Praktik dijalankan dengan bantuan otomatis GitHub Copilot dan dicatat dalam bukti.
 
