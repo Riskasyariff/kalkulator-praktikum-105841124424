@@ -1,0 +1,1 @@
+Commit menyimpan snapshot file yang dilacak.
