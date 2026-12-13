@@ -11,3 +11,7 @@ Dibuat oleh: Riska Amalia Putri
 ```
 python3 kalkulator.py
 ```
+
+## Fitur
+
+- Penjumlahan dan pengurangan
