@@ -5,3 +5,9 @@ Proyek latihan praktikum Git.
 Praktik dijalankan dengan bantuan otomatis GitHub Copilot dan dicatat dalam bukti.
 
 Dibuat oleh: Riska Amalia Putri
+
+## Cara Menjalankan
+
+```
+python3 kalkulator.py
+```
