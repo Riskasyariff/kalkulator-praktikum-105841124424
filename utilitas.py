@@ -7,3 +7,7 @@ def pangkat(a, b):
     return a ** b
 
 # Penulis: Riska Amalia Putri; bantuan otomatis GitHub Copilot.
+
+
+def modulus(a, b):
+    return a % b
