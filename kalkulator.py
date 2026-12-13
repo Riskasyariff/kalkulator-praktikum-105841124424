@@ -21,6 +21,10 @@ def bagi(a, b):
     return a / b
 
 
+def maksimum(a, b):
+    return max(a, b)
+
+
 if __name__ == "__main__":
     # Contoh tetap membuat hasil awal mudah dibandingkan dengan modul.
     print("Kalkulator Praktikum Git")
@@ -28,3 +32,4 @@ if __name__ == "__main__":
     print(format_hasil("-", 7, 4, kurang(7, 4)))
     print(format_hasil("x", 6, 7, kali(6, 7)))
     print(format_hasil(":", 8, 2, bagi(8, 2)))
+    print("maksimum(9, 4) =", maksimum(9, 4))
