@@ -25,6 +25,12 @@ def maksimum(a, b):
     return max(a, b)
 
 
+def akar(a):
+    if a < 0:
+        return "Error: akar bilangan negatif"
+    return round(a ** 0.5, 2)
+
+
 if __name__ == "__main__":
     # Contoh tetap membuat hasil awal mudah dibandingkan dengan modul.
     print("Kalkulator Praktikum Git")
@@ -35,3 +41,4 @@ if __name__ == "__main__":
     print("maksimum(9, 4) =", maksimum(9, 4))
     print(format_hasil("^", 2, 10, pangkat(2, 10)))
     print(format_hasil("%", 17, 5, modulus(17, 5)))
+    print("akar 16 =", akar(16))
