@@ -16,6 +16,9 @@ python3 kalkulator.py
 
 - Penjumlahan, pengurangan, perkalian, pembagian, dan maksimum
 - Perpangkatan
+- Modulus dengan pemeriksaan pembagi nol
+- Akar dengan pemeriksaan bilangan negatif
+- Pembagian dibulatkan sampai dua desimal
 
 ## Penulis
 
