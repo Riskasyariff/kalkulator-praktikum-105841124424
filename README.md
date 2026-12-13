@@ -20,3 +20,5 @@ python3 kalkulator.py
 ## Penulis
 
 Riska Amalia Putri. Pengembangan praktikum ini dibantu GitHub Copilot.
+
+Clone kedua hanya simulasi rekan, tetap memakai akun dan penulis yang sama.
