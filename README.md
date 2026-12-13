@@ -1,0 +1,5 @@
+# Kalkulator Sederhana
+
+Proyek latihan praktikum Git.
+
+Praktik dijalankan dengan bantuan otomatis GitHub Copilot dan dicatat dalam bukti.
