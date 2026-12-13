@@ -1,4 +1,5 @@
 # kalkulator.py - Kalkulator sederhana
+# Pemformatan dipisahkan supaya tampilan konsisten antaroperasi.
 from utilitas import format_hasil
 
 
@@ -7,5 +8,6 @@ def tambah(a, b):
 
 
 if __name__ == "__main__":
+    # Contoh tetap membuat hasil awal mudah dibandingkan dengan modul.
     print("Kalkulator Sederhana")
     print(format_hasil("+", 2, 3, tambah(2, 3)))
