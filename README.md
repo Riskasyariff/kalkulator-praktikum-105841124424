@@ -1,6 +1,6 @@
 # Kalkulator Sederhana
 
-Proyek kalkulator untuk pembelajaran Git di folder utama.
+Proyek kalkulator untuk pembelajaran Git dan simulasi sinkronisasi dua clone.
 
 Praktik dijalankan dengan bantuan otomatis GitHub Copilot dan dicatat dalam bukti.
 
